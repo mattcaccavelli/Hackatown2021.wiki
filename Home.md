@@ -1,6 +1,6 @@
 # Welcome to the Hackatown2021 wiki!
 
-Hackatown 2021 For our project, we have decided to create a Farm Manager game using Asperite and Unity. The goal is intended to educate kids to a eco-friendly lifestyle. For instance it will teach youngsters about recycling, the importance of no wasting food and to the use of pesticide.
+This project was made for Hackatown 2021, a Hackathon promoting green-cities and their transition clean energy. Using Aseprite and Unity, we built a game educating the player on the use of pesticide and food waste management. 
 
 
 
